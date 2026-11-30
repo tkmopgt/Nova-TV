@@ -1,9 +1,10 @@
 {
-  "version": "3.98",
-  "vcode": 119,
-  "apk_url": "https://raw.githubusercontent.com/tkmopgt/Nova-TV/main/NOVA_TV_v3.98.apk",
-  "novedades": "Arreglamos la lupa de Buscar en la TV: antes la app creia que la TV era un celular y escondia el teclado, por eso no dejaba escribir. Ahora en la TV siempre aparece el teclado de la app (se maneja con las flechas y OK, como en el login), y en el celular sigue saliendo el teclado del telefono. Tambien sigue el teclado nuevo para escribir usuario y contrasena. Si al instalar sale 'no se pudo analizar el paquete', borra las descargas viejas de NOVA TV y descarga de nuevo."
+  "version": "4.02",
+  "vcode": 123,
+  "apk_url": "https://raw.githubusercontent.com/tkmopgt/Nova-TV/main/NOVA_TV_v4.02.apk",
+  "novedades": "La app ahora abre mucho mas rapido con la lista grande. Antes dibujaba los 1.162 canales de una vez y la tele se quedaba pensando; ahora dibuja las primeras tarjetas al toque y el resto las va agregando atras sin trabar el control. Tambien la tele deja de calcular lo que esta fuera de la pantalla. Medido con un procesador 6 veces mas lento: antes aparecia la lista a los 6,5 segundos, ahora a los 2,1. Todo lo demas queda igual."
 }
+
 
 
 
