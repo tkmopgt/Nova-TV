@@ -1,9 +1,10 @@
 {
-  "version": "4.02",
-  "vcode": 123,
-  "apk_url": "https://raw.githubusercontent.com/tkmopgt/Nova-TV/main/NOVA_TV_v4.02.apk",
-  "novedades": "La app ahora abre mucho mas rapido con la lista grande. Antes dibujaba los 1.162 canales de una vez y la tele se quedaba pensando; ahora dibuja las primeras tarjetas al toque y el resto las va agregando atras sin trabar el control. Tambien la tele deja de calcular lo que esta fuera de la pantalla. Medido con un procesador 6 veces mas lento: antes aparecia la lista a los 6,5 segundos, ahora a los 2,1. Todo lo demas queda igual."
+  "version": "4.03",
+  "vcode": 124,
+  "apk_url": "https://raw.githubusercontent.com/tkmopgt/Nova-TV/main/NOVA_TV_v4.03.apk",
+  "novedades": "Arreglamos el numero de version que se veia en Ajustes: decia 'Version 3.90' fijo aunque la app ya era mas nueva. Ahora toma la version real, asi que en Ajustes va a decir Version 4.03 y en el login NOVA TV v4.03. Sigue con los 1.411 canales y la carga rapida de la 4.02."
 }
+
 
 
 
