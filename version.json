@@ -1,9 +1,10 @@
 {
-  "version": "4.06",
-  "vcode": 127,
-  "apk_url": "https://raw.githubusercontent.com/tkmopgt/Nova-TV/main/NOVA_TV_v4.06.apk",
-  "novedades": "Integrados los 13 canales publicos de series aprobados en la seccion Series. Lista interna: 1419 entradas; Todo Novelas ya existia y se evito duplicarlo. Mantiene los 8 deportivos y los cambios de canales nacionales. Diseño, logo, teclado, reproductor y demas funciones sin cambios. Reproduccion pendiente de confirmar en la TV del usuario."
+  "version": "4.07",
+  "vcode": 128,
+  "apk_url": "https://raw.githubusercontent.com/tkmopgt/Nova-TV/main/NOVA_TV_v4.07.apk",
+  "novedades": "12 señales públicas de deportes extremos en Novedades: 8 variantes Red Bull TV, 2 FUEL TV, World of Freesports y Outside TV. 9 entradas nuevas y 3 existentes marcadas como novedades, sin duplicar URLs. Lista: 1428 entradas. Diseño y demás funciones sin cambios. Disponibilidad y reproducción pendientes de confirmar en la TV."
 }
+
 
 
 
