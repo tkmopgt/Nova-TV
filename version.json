@@ -1,9 +1,10 @@
 {
-  "version": "4.05",
-  "vcode": 126,
-  "apk_url": "https://raw.githubusercontent.com/tkmopgt/Nova-TV/main/NOVA_TV_v4.05.apk",
-  "novedades": "Integrados 8 canales deportivos publicos probados en la lista interna: beIN SPORTS XTRA Español, FIFA+ Latinoamerica, Red Bull TV Español, CBS Sports Golazo, beIN SPORTS XTRA, FUEL TV, World of Freesports y PGA Tour. Lista interna de 1407 entradas. Mantiene los cambios de canales nacionales de 4.04. Diseño, teclado, reproductor y demas funciones sin cambios."
+  "version": "4.06",
+  "vcode": 127,
+  "apk_url": "https://raw.githubusercontent.com/tkmopgt/Nova-TV/main/NOVA_TV_v4.06.apk",
+  "novedades": "Integrados los 13 canales publicos de series aprobados en la seccion Series. Lista interna: 1419 entradas; Todo Novelas ya existia y se evito duplicarlo. Mantiene los 8 deportivos y los cambios de canales nacionales. Diseño, logo, teclado, reproductor y demas funciones sin cambios. Reproduccion pendiente de confirmar en la TV del usuario."
 }
+
 
 
 
