@@ -1,9 +1,10 @@
 {
-  "version": "4.10",
-  "vcode": 131,
-  "apk_url": "https://raw.githubusercontent.com/tkmopgt/Nova-TV/main/NOVA_TV_v4.10.apk",
-  "novedades": "Canales sin señal: máximo dos intentos de hasta 15 segundos. Si no inicia, detiene la conexión y muestra Reintentar / Volver a canales, compatibles con móvil y control de TV. Mantiene carga morada, animación y catálogo de 4.09."
+  "version": "4.11",
+  "vcode": 132,
+  "apk_url": "https://raw.githubusercontent.com/tkmopgt/Nova-TV/main/NOVA_TV_v4.11.apk",
+  "novedades": "Control remoto: CH arriba/abajo cambia al siguiente/anterior canal de TV dentro de la sección donde se abrió el reproductor. Conserva el orden y vuelve al principio/final al llegar al extremo. No cambia volumen ni flechas. Mantiene los dos intentos y aviso de 4.10, catálogo y diseño."
 }
+
 
 
 
