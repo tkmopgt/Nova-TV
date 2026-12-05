@@ -1,9 +1,11 @@
 {
-  "version": "4.11",
-  "vcode": 132,
-  "apk_url": "https://raw.githubusercontent.com/tkmopgt/Nova-TV/main/NOVA_TV_v4.11.apk",
-  "novedades": "Control remoto: CH arriba/abajo cambia al siguiente/anterior canal de TV dentro de la sección donde se abrió el reproductor. Conserva el orden y vuelve al principio/final al llegar al extremo. No cambia volumen ni flechas. Mantiene los dos intentos y aviso de 4.10, catálogo y diseño."
+  "version": "4.12",
+  "vcode": 133,
+  "apk_url": "https://raw.githubusercontent.com/tkmopgt/Nova-TV/main/NOVA_TV_v4.12.apk",
+  "novedades": "4.12 corregida antes de publicar: durante reproducción, mantener OK 1 segundo muestra Agregar a Favoritos o Quitar de Favoritos según el estado. Un toque OK confirma, Cancelar/Atrás no cambia favoritos. Mantiene CH por sección, carga morada, dos intentos, catálogo y diseño."
 }
+
+
 
 
 
