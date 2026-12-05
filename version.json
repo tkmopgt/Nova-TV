@@ -1,9 +1,10 @@
 {
-  "version": "4.09",
-  "vcode": 130,
-  "apk_url": "https://raw.githubusercontent.com/tkmopgt/Nova-TV/main/NOVA_TV_v4.09.apk",
-  "novedades": "Se quitó únicamente el número de versión antiguo del cartel de inicio. Conserva la animación, logo, Disfruta sin límites, carga morada, canales y demás funciones de 4.08. La versión real sigue visible en Ajustes."
+  "version": "4.10",
+  "vcode": 131,
+  "apk_url": "https://raw.githubusercontent.com/tkmopgt/Nova-TV/main/NOVA_TV_v4.10.apk",
+  "novedades": "Canales sin señal: máximo dos intentos de hasta 15 segundos. Si no inicia, detiene la conexión y muestra Reintentar / Volver a canales, compatibles con móvil y control de TV. Mantiene carga morada, animación y catálogo de 4.09."
 }
+
 
 
 
