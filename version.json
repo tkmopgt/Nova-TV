@@ -1,9 +1,10 @@
 {
-  "version": "4.07",
-  "vcode": 128,
-  "apk_url": "https://raw.githubusercontent.com/tkmopgt/Nova-TV/main/NOVA_TV_v4.07.apk",
-  "novedades": "12 señales públicas de deportes extremos en Novedades: 8 variantes Red Bull TV, 2 FUEL TV, World of Freesports y Outside TV. 9 entradas nuevas y 3 existentes marcadas como novedades, sin duplicar URLs. Lista: 1428 entradas. Diseño y demás funciones sin cambios. Disponibilidad y reproducción pendientes de confirmar en la TV."
+  "version": "4.08",
+  "vcode": 129,
+  "apk_url": "https://raw.githubusercontent.com/tkmopgt/Nova-TV/main/NOVA_TV_v4.08.apk",
+  "novedades": "Pantalla de carga opción 4: símbolo morado compacto, nombre y logo del canal, barra de carga y porcentaje medido cuando hay datos. Adaptada para Android móvil vertical/horizontal y TV. Sin contador ficticio: muestra Conectando cuando no puede medir la carga. Mantiene todos los canales y funciones de 4.07."
 }
+
 
 
 
