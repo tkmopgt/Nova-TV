@@ -1,9 +1,10 @@
 {
-  "version": "4.12",
-  "vcode": 133,
-  "apk_url": "https://raw.githubusercontent.com/tkmopgt/Nova-TV/main/NOVA_TV_v4.12.apk",
-  "novedades": "4.12 corregida antes de publicar: durante reproducción, mantener OK 1 segundo muestra Agregar a Favoritos o Quitar de Favoritos según el estado. Un toque OK confirma, Cancelar/Atrás no cambia favoritos. Mantiene CH por sección, carga morada, dos intentos, catálogo y diseño."
+  "version": "4.13",
+  "vcode": 134,
+  "apk_url": "https://raw.githubusercontent.com/tkmopgt/Nova-TV/main/NOVA_TV_v4.13.apk",
+  "novedades": "Mientras miras un canal, mantener OK 1 segundo muestra Agregar/Quitar de Favoritos. El mensaje permanece 1,5 segundos; OK confirma y, sin respuesta, se cierra sin cambios. Mantiene CH por sección, carga morada, dos intentos y todos los canales."
 }
+
 
 
 
