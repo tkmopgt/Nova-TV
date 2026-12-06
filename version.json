@@ -1,9 +1,10 @@
 {
-  "version": "4.15",
-  "vcode": 136,
-  "apk_url": "https://raw.githubusercontent.com/tkmopgt/Nova-TV/main/NOVA_TV_v4.15.apk",
-  "novedades": "274 señales de TDTChannels probadas añadidas por sección y visibles también en Novedades. Conserva las 469 añadidas en 4.14, canales anteriores, diseño, CH y favoritos. Catálogo integrado: 2171 entradas."
+  "version": "4.16",
+  "vcode": 137,
+  "apk_url": "https://raw.githubusercontent.com/tkmopgt/Nova-TV/main/NOVA_TV_v4.16.apk",
+  "novedades": "CH subir/bajar ahora recorre también los canales de Películas y Series, manteniendo la sección. Cinco enlaces bolivianos adicionales en En Vivo y Novedades. Conserva canales, diseño y favoritos."
 }
+
 
 
 
